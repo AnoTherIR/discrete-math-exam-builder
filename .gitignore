@@ -1,0 +1,16 @@
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.xdv
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.zip
+__pycache__/
+_build/
+_tmp/

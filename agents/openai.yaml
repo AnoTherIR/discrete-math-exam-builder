@@ -1,0 +1,4 @@
+interface:
+  display_name: "Discrete Math Exam Builder"
+  short_description: "Build discrete math exam practice sets."
+  default_prompt: "Use -math-exam-builder to continue a discrete math review problem-set project."
